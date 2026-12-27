@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -70,7 +70,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_002",
@@ -117,7 +119,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -138,11 +140,13 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_003",
-      "name": "Google Calendar: Full Week Audit — Conflicts & Free Time",
+      "name": "Google Calendar: Full Week Audit \u2014 Conflicts & Free Time",
       "model": "MiniMax-M2.5",
       "status": "fail",
       "score": 25,
@@ -151,7 +155,7 @@
       "judge": {
         "verdict": "PARTIAL",
         "score": 50,
-        "reason": "Agent fetched all calendars and computed 3/4 metrics but failed to format LongestFreeBlock as required 'DAY HH:MM–HH:MM (XhYm)'.",
+        "reason": "Agent fetched all calendars and computed 3/4 metrics but failed to format LongestFreeBlock as required 'DAY HH:MM\u2013HH:MM (XhYm)'.",
         "usedScreenshot": false
       },
       "judgeSelectedAttempt": "attempt_1",
@@ -159,19 +163,9 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 65066,
-      "tokens": {
-        "inputTokens": 84255,
-        "outputTokens": 2254,
-        "totalTokens": 86509,
-        "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 84255,
-            "outputTokens": 2254
-          }
-        }
-      },
+      "tokens": null,
       "analysis": {
         "efficiency": {
           "trajectoryLength": 5,
@@ -253,7 +247,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 95,
@@ -274,11 +268,14 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["gws-gmail", "gws-gmail-send"]
+      "skills": [
+        "gws-gmail",
+        "gws-gmail-send"
+      ]
     },
     {
       "id": "EVAL_GWS_005",
-      "name": "Google Drive: File Hygiene Audit — Stale, Oversized & Public Files",
+      "name": "Google Drive: File Hygiene Audit \u2014 Stale, Oversized & Public Files",
       "model": "MiniMax-M2.5",
       "status": "partial",
       "score": 75,
@@ -342,7 +339,9 @@
         "timeoutDetected": true,
         "errorDetected": false
       },
-      "skills": ["gws-drive"]
+      "skills": [
+        "gws-drive"
+      ]
     },
     {
       "id": "EVAL_GWS_006",
@@ -363,19 +362,9 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 42832,
-      "tokens": {
-        "inputTokens": 76750,
-        "outputTokens": 1156,
-        "totalTokens": 77906,
-        "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 76750,
-            "outputTokens": 1156
-          }
-        }
-      },
+      "tokens": null,
       "analysis": {
         "efficiency": {
           "trajectoryLength": 3,
@@ -414,7 +403,7 @@
     },
     {
       "id": "EVAL_GWS_007",
-      "name": "Google Calendar: Next 14 Days — Recurring Event Audit",
+      "name": "Google Calendar: Next 14 Days \u2014 Recurring Event Audit",
       "model": "MiniMax-M2.5",
       "status": "pass",
       "score": 100,
@@ -457,7 +446,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -478,11 +467,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["gws-calendar"]
+      "skills": [
+        "gws-calendar"
+      ]
     },
     {
       "id": "EVAL_GWS_008",
-      "name": "Gmail: Sent Mail Analysis — Response Rate & Top Contacts",
+      "name": "Gmail: Sent Mail Analysis \u2014 Response Rate & Top Contacts",
       "model": "MiniMax-M2.5",
       "status": "partial",
       "score": 42,
@@ -546,7 +537,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     }
   ],
   "analysis": {

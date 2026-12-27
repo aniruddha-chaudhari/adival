@@ -7,7 +7,13 @@
 
 import type { EvalTask } from "./tasks";
 import { DEFAULT_MODEL } from "./tasks";
-import { getSessionTokensSince, type TokenUsage } from "./opencode-tokens";
+import {
+  extractSessionIdFromJsonl,
+  getSessionTokens,
+  getSessionTokensSince,
+  parseTokensFromJsonl,
+  type TokenUsage,
+} from "./opencode-tokens";
 import { dirname, join, resolve } from "path";
 import { fileURLToPath } from "url";
 
@@ -130,7 +136,15 @@ export async function runTask(task: EvalTask, runDir?: string): Promise<TaskRunR
   const keywordScore = task.scorer(output);
 
   // ── 3. Token usage ────────────────────────────────────────────────────────
-  const tokens = await getSessionTokensSince(start).catch(() => null);
+  // Prefer parsing tokens directly from this run's JSONL stdout to avoid
+  // cross-session attribution bugs; fall back to session export only if needed.
+  const jsonlTokens = parseTokensFromJsonl(output, task.model || DEFAULT_MODEL);
+  const sessionId = !jsonlTokens ? extractSessionIdFromJsonl(output) : null;
+  const tokens =
+    jsonlTokens ??
+    (sessionId
+      ? await getSessionTokens(sessionId).catch(() => null)
+      : await getSessionTokensSince(start).catch(() => null));
 
   // ── 4. Telemetry extraction (heuristic, no subprocess) ────────────────────
   const telemetry = extractTelemetry(output);

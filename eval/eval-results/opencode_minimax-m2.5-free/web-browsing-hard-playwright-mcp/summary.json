@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -94,13 +94,13 @@
       "toolCallCount": 3,
       "elapsedMs": 74432,
       "tokens": {
-        "inputTokens": 16049,
-        "outputTokens": 3445,
-        "totalTokens": 19494,
+        "inputTokens": 28015,
+        "outputTokens": 893,
+        "totalTokens": 28908,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 16049,
-            "outputTokens": 3445
+            "inputTokens": 28015,
+            "outputTokens": 893
           }
         }
       },
@@ -117,7 +117,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -162,13 +162,13 @@
       "toolCallCount": 4,
       "elapsedMs": 52684,
       "tokens": {
-        "inputTokens": 20927,
-        "outputTokens": 6719,
-        "totalTokens": 27646,
+        "inputTokens": 16563,
+        "outputTokens": 515,
+        "totalTokens": 17078,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 20927,
-            "outputTokens": 6719
+            "inputTokens": 16563,
+            "outputTokens": 515
           }
         }
       },
@@ -185,7 +185,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -230,13 +230,13 @@
       "toolCallCount": 2,
       "elapsedMs": 72971,
       "tokens": {
-        "inputTokens": 26076,
-        "outputTokens": 9987,
-        "totalTokens": 36063,
+        "inputTokens": 5769,
+        "outputTokens": 1851,
+        "totalTokens": 7620,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 26076,
-            "outputTokens": 9987
+            "inputTokens": 5769,
+            "outputTokens": 1851
           }
         }
       },
@@ -253,7 +253,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -298,13 +298,13 @@
       "toolCallCount": 5,
       "elapsedMs": 84102,
       "tokens": {
-        "inputTokens": 31496,
-        "outputTokens": 13383,
-        "totalTokens": 44879,
+        "inputTokens": 27342,
+        "outputTokens": 1560,
+        "totalTokens": 28902,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 31496,
-            "outputTokens": 13383
+            "inputTokens": 27342,
+            "outputTokens": 1560
           }
         }
       },
@@ -321,7 +321,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -366,13 +366,13 @@
       "toolCallCount": 6,
       "elapsedMs": 191236,
       "tokens": {
-        "inputTokens": 40981,
-        "outputTokens": 19289,
-        "totalTokens": 60270,
+        "inputTokens": 32119,
+        "outputTokens": 4458,
+        "totalTokens": 36577,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 40981,
-            "outputTokens": 19289
+            "inputTokens": 32119,
+            "outputTokens": 4458
           }
         }
       },
@@ -389,7 +389,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -457,7 +457,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -502,13 +502,13 @@
       "toolCallCount": 2,
       "elapsedMs": 49683,
       "tokens": {
-        "inputTokens": 50195,
-        "outputTokens": 25020,
-        "totalTokens": 75215,
+        "inputTokens": 7202,
+        "outputTokens": 586,
+        "totalTokens": 7788,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 50195,
-            "outputTokens": 25020
+            "inputTokens": 7202,
+            "outputTokens": 586
           }
         }
       },
@@ -525,7 +525,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -570,13 +570,13 @@
       "toolCallCount": 15,
       "elapsedMs": 185795,
       "tokens": {
-        "inputTokens": 58054,
-        "outputTokens": 29899,
-        "totalTokens": 87953,
+        "inputTokens": 21483,
+        "outputTokens": 4123,
+        "totalTokens": 25606,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 58054,
-            "outputTokens": 29899
+            "inputTokens": 21483,
+            "outputTokens": 4123
           }
         }
       },
@@ -618,7 +618,7 @@
     },
     {
       "id": "EVAL_GH_003",
-      "name": "GitHub: Issue Triage — Label & Milestone Extraction",
+      "name": "GitHub: Issue Triage \u2014 Label & Milestone Extraction",
       "model": "MiniMax-M2.5",
       "status": "pass",
       "score": 100,
@@ -638,13 +638,13 @@
       "toolCallCount": 5,
       "elapsedMs": 66824,
       "tokens": {
-        "inputTokens": 62119,
-        "outputTokens": 32424,
-        "totalTokens": 94543,
+        "inputTokens": 46051,
+        "outputTokens": 1223,
+        "totalTokens": 47274,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 62119,
-            "outputTokens": 32424
+            "inputTokens": 46051,
+            "outputTokens": 1223
           }
         }
       },
@@ -661,7 +661,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,

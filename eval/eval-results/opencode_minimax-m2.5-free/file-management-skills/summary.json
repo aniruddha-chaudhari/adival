@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -70,7 +70,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_002",
@@ -138,7 +140,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["docx"]
+      "skills": [
+        "docx"
+      ]
     },
     {
       "id": "EVAL_FM_003",
@@ -181,13 +185,13 @@
       "toolCallCount": 3,
       "elapsedMs": 69246,
       "tokens": {
-        "inputTokens": 12966,
-        "outputTokens": 5118,
-        "totalTokens": 18084,
+        "inputTokens": 1200,
+        "outputTokens": 1312,
+        "totalTokens": 2512,
         "byModel": {
           "minimax-m2.5-free": {
-            "inputTokens": 12966,
-            "outputTokens": 5118
+            "inputTokens": 1200,
+            "outputTokens": 1312
           }
         }
       },
@@ -204,7 +208,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -359,7 +363,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -448,7 +452,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_010",
@@ -495,7 +501,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -516,11 +522,14 @@
         "timeoutDetected": true,
         "errorDetected": false
       },
-      "skills": ["docx", "xlsx"]
+      "skills": [
+        "docx",
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_011",
-      "name": "Office Multi-App: PDF Financial Report → Excel Analysis + Word Summary",
+      "name": "Office Multi-App: PDF Financial Report \u2192 Excel Analysis + Word Summary",
       "model": "MiniMax-M2.5",
       "status": "pass",
       "score": 90,
@@ -563,7 +572,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -584,11 +593,15 @@
         "timeoutDetected": true,
         "errorDetected": false
       },
-      "skills": ["docx", "pdf", "xlsx"]
+      "skills": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_012",
-      "name": "Excel: Cell-Level Formula — Count Countries per Company with Employee Filter",
+      "name": "Excel: Cell-Level Formula \u2014 Count Countries per Company with Employee Filter",
       "model": "MiniMax-M2.5",
       "status": "pass",
       "score": 88,
@@ -631,7 +644,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -652,11 +665,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_013",
-      "name": "Excel: Sheet-Level Manipulation — Merge RANGES into LISTS with Sorted Sections and Totals",
+      "name": "Excel: Sheet-Level Manipulation \u2014 Merge RANGES into LISTS with Sorted Sections and Totals",
       "model": "MiniMax-M2.5",
       "status": "partial",
       "score": 63,
@@ -720,7 +735,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_014",
@@ -788,7 +805,9 @@
         "timeoutDetected": true,
         "errorDetected": false
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_015",

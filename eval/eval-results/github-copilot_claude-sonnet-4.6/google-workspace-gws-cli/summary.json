@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -70,7 +70,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["gws-gmail-triage"]
+      "skills": [
+        "gws-gmail-triage"
+      ]
     },
     {
       "id": "EVAL_GWS_002",
@@ -117,7 +119,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -138,11 +140,13 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_003",
-      "name": "Google Calendar: Full Week Audit — Conflicts & Free Time",
+      "name": "Google Calendar: Full Week Audit \u2014 Conflicts & Free Time",
       "model": "claude-sonnet-4-6",
       "status": "fail",
       "score": 25,
@@ -159,7 +163,7 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 76063,
       "tokens": {
         "inputTokens": 47816,
@@ -253,7 +257,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -274,11 +278,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_005",
-      "name": "Google Drive: File Hygiene Audit — Stale, Oversized & Public Files",
+      "name": "Google Drive: File Hygiene Audit \u2014 Stale, Oversized & Public Files",
       "model": "claude-sonnet-4-6",
       "status": "partial",
       "score": 67,
@@ -321,7 +327,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -342,7 +348,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-drive"]
+      "skills": [
+        "gws-drive"
+      ]
     },
     {
       "id": "EVAL_GWS_006",
@@ -363,7 +371,7 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 41406,
       "tokens": {
         "inputTokens": 96267,
@@ -414,7 +422,7 @@
     },
     {
       "id": "EVAL_GWS_007",
-      "name": "Google Calendar: Next 14 Days — Recurring Event Audit",
+      "name": "Google Calendar: Next 14 Days \u2014 Recurring Event Audit",
       "model": "claude-sonnet-4-6",
       "status": "partial",
       "score": 67,
@@ -457,7 +465,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -478,11 +486,13 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-calendar-agenda"]
+      "skills": [
+        "gws-calendar-agenda"
+      ]
     },
     {
       "id": "EVAL_GWS_008",
-      "name": "Gmail: Sent Mail Analysis — Response Rate & Top Contacts",
+      "name": "Gmail: Sent Mail Analysis \u2014 Response Rate & Top Contacts",
       "model": "claude-sonnet-4-6",
       "status": "partial",
       "score": 59,
@@ -546,7 +556,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     }
   ],
   "analysis": {

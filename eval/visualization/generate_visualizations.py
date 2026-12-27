@@ -166,11 +166,12 @@ class EvalResultsAggregator:
             all_tool_call_counts = []
 
             for result in results:
-                # Token data
-                tokens = result.get("tokens") or {}
-                all_input_tokens.append(tokens.get("inputTokens", 0))
-                all_output_tokens.append(tokens.get("outputTokens", 0))
-                all_total_tokens.append(tokens.get("totalTokens", 0))
+                # Token data (skip null/unlogged runs instead of counting them as 0)
+                tokens = result.get("tokens")
+                if tokens:
+                    all_input_tokens.append(tokens.get("inputTokens", 0))
+                    all_output_tokens.append(tokens.get("outputTokens", 0))
+                    all_total_tokens.append(tokens.get("totalTokens", 0))
 
                 # Score
                 all_scores.append(result.get("score", 0))

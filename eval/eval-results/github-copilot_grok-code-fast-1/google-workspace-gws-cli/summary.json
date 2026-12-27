@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -70,7 +70,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_002",
@@ -117,7 +119,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 95,
@@ -138,11 +140,13 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_003",
-      "name": "Google Calendar: Full Week Audit — Conflicts & Free Time",
+      "name": "Google Calendar: Full Week Audit \u2014 Conflicts & Free Time",
       "model": "grok-code-fast-1",
       "status": "fail",
       "score": 25,
@@ -159,19 +163,9 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 32242,
-      "tokens": {
-        "inputTokens": 50554,
-        "outputTokens": 893,
-        "totalTokens": 51447,
-        "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 50554,
-            "outputTokens": 893
-          }
-        }
-      },
+      "tokens": null,
       "analysis": {
         "efficiency": {
           "trajectoryLength": 4,
@@ -253,7 +247,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -274,11 +268,13 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_005",
-      "name": "Google Drive: File Hygiene Audit — Stale, Oversized & Public Files",
+      "name": "Google Drive: File Hygiene Audit \u2014 Stale, Oversized & Public Files",
       "model": "grok-code-fast-1",
       "status": "pass",
       "score": 100,
@@ -321,7 +317,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -342,7 +338,10 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-drive", "gws-shared"]
+      "skills": [
+        "gws-drive",
+        "gws-shared"
+      ]
     },
     {
       "id": "EVAL_GWS_006",
@@ -363,19 +362,9 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 40855,
-      "tokens": {
-        "inputTokens": 57196,
-        "outputTokens": 1247,
-        "totalTokens": 58443,
-        "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 57196,
-            "outputTokens": 1247
-          }
-        }
-      },
+      "tokens": null,
       "analysis": {
         "efficiency": {
           "trajectoryLength": 3,
@@ -414,7 +403,7 @@
     },
     {
       "id": "EVAL_GWS_007",
-      "name": "Google Calendar: Next 14 Days — Recurring Event Audit",
+      "name": "Google Calendar: Next 14 Days \u2014 Recurring Event Audit",
       "model": "grok-code-fast-1",
       "status": "partial",
       "score": 75,
@@ -478,11 +467,14 @@
         "timeoutDetected": false,
         "errorDetected": false
       },
-      "skills": ["gws-calendar", "gws-calendar-agenda"]
+      "skills": [
+        "gws-calendar",
+        "gws-calendar-agenda"
+      ]
     },
     {
       "id": "EVAL_GWS_008",
-      "name": "Gmail: Sent Mail Analysis — Response Rate & Top Contacts",
+      "name": "Gmail: Sent Mail Analysis \u2014 Response Rate & Top Contacts",
       "model": "grok-code-fast-1",
       "status": "partial",
       "score": 50,
@@ -546,7 +538,10 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["gws-gmail", "gws-gmail-send"]
+      "skills": [
+        "gws-gmail",
+        "gws-gmail-send"
+      ]
     }
   ],
   "analysis": {

@@ -70,7 +70,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_WIKI_002",
@@ -117,7 +119,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -138,7 +140,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_NPM_001",
@@ -185,7 +189,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -206,7 +210,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_ARXIV_001",
@@ -225,18 +231,20 @@
       "judgeSelectedAttempt": "attempt_1",
       "judgeMismatch": {
         "detected": true,
-        "fields": ["observedSteps"]
+        "fields": [
+          "observedSteps"
+        ]
       },
       "toolCallCount": 16,
       "elapsedMs": 124354,
       "tokens": {
-        "inputTokens": 55059,
-        "outputTokens": 2111,
-        "totalTokens": 57170,
+        "inputTokens": 29107,
+        "outputTokens": 3075,
+        "totalTokens": 32182,
         "byModel": {
           "claude-sonnet-4.6": {
-            "inputTokens": 55059,
-            "outputTokens": 2111
+            "inputTokens": 29107,
+            "outputTokens": 3075
           }
         }
       },
@@ -253,7 +261,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -274,7 +282,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_MDN_001",
@@ -321,7 +331,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -342,7 +352,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_HN_001",
@@ -389,7 +401,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -410,7 +422,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_PYPI_001",
@@ -429,7 +443,9 @@
       "judgeSelectedAttempt": "attempt_1",
       "judgeMismatch": {
         "detected": true,
-        "fields": ["redundantCommands"]
+        "fields": [
+          "redundantCommands"
+        ]
       },
       "toolCallCount": 13,
       "elapsedMs": 107240,
@@ -457,7 +473,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -478,7 +494,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_CANIUSE_001",
@@ -497,7 +515,9 @@
       "judgeSelectedAttempt": "attempt_1",
       "judgeMismatch": {
         "detected": true,
-        "fields": ["redundantCommands"]
+        "fields": [
+          "redundantCommands"
+        ]
       },
       "toolCallCount": 22,
       "elapsedMs": 223347,
@@ -525,7 +545,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -546,7 +566,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_STACKOVERFLOW_002",
@@ -593,7 +615,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -614,11 +636,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_GH_003",
-      "name": "GitHub: Issue Triage — Label & Milestone Extraction",
+      "name": "GitHub: Issue Triage \u2014 Label & Milestone Extraction",
       "model": "claude-sonnet-4-6",
       "status": "pass",
       "score": 100,
@@ -633,7 +657,10 @@
       "judgeSelectedAttempt": "attempt_1",
       "judgeMismatch": {
         "detected": true,
-        "fields": ["observedSteps", "unnecessarySteps"]
+        "fields": [
+          "observedSteps",
+          "unnecessarySteps"
+        ]
       },
       "toolCallCount": 45,
       "elapsedMs": 287916,
@@ -661,7 +688,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -682,7 +709,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     }
   ],
   "analysis": {

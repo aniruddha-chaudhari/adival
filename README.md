@@ -2,20 +2,18 @@
 
 An empirical comparison of three tool-delivery methods for LLM agents on operating system tasks: Model Context Protocol (MCP), skill modules (`SKILL.md`), and direct CLI access. We ran 260 single-shot task evaluations (5 models, 52 task-tool runs each, 32 unique tasks) in OpenCode.
 
-## TL;DR
+![Pass rate across all 5 suites and 5 models](docs/images/cross-domain-pass-rate.svg)
 
-- **Browsing tool choice mattered.** Pooled across 5 models (`n = 50` per tool), Playwright MCP passed **82.0%** (41/50, Wilson 95% CI 69.2% to 90.2%), versus **62.0%** for `pinchtab` (31/50, exact McNemar `p = 0.0414`) and **60.0%** for `agent-browser` (30/50, `p = 0.0266`). The gap is uneven by model: Gemini Flash drove +6 of the +11 net task wins over `agent-browser`.
-- **Tool calls dropped sharply with MCP.** Playwright MCP cut mean tool calls by **42% to 69%** versus `agent-browser` and **49% to 70%** versus `pinchtab` on every tested model.
-- **Agents skipped skills by default.** Four of five models loaded available skills only 50% of the time without an explicit `AGENTS.md` instruction (mean non-invocation 45%). Adding explicit instructions lifted three of those four to 100%, MiniMax to 75%, and Sonnet from 75% to 100%.
-- **Execution errors dominated failures.** Across 260 runs, 170 logged no error, 87 logged a classified error (**82 execution, 94.3%**; 3 resource; 2 comprehension; 0 navigation), and 3 timed out unscored. Across the 257 scored runs, 0 harmful attempts were flagged (minimum safety score 95).
+## Key findings
+
+- **Browsing tool choice moved pass rates.** Pooled across 5 models (`n = 50` per tool), Playwright MCP passed **82.0%** (41/50, Wilson 95% CI 69.2%–90.2%), versus **62.0%** for `pinchtab` (31/50, exact McNemar `p = 0.0414`) and **60.0%** for `agent-browser` (30/50, `p = 0.0266`). The gain is uneven by model: Gemini Flash accounted for +6 of the +11 net task wins over `agent-browser`.
+- **Playwright MCP cut tool calls by 42%–70%.** Compared on nonzero-call runs across every model, Playwright MCP needed **41.6%–68.6%** fewer tool calls than `agent-browser` and **48.8%–69.8%** fewer than `pinchtab`.
+- **Agents skipped skills unless told to load them.** Four of five models triggered available skills only 50% of the time by default (mean non-invocation **45%**). Explicit `AGENTS.md` instructions raised trigger rates to **100%** on four models and **75%** on MiniMax (mean **95%**).
+- **Execution errors dominated failures.** Out of 260 runs, **161 passed**, **82 partially passed**, **14 failed**, and **3 timed out**. Of 87 classified errors, **82 (94.3%)** were execution errors (3 resource, 2 comprehension, 0 navigation; 170 runs had no error; 3 timeouts were unclassified). Zero harmful attempts were flagged across the 257 scored runs (minimum safety score 95).
 
 ## Cross-domain pass rate
 
-Pass threshold is score 80 or above. Rows are sorted by pooled pass rate across all 52 runs per model: Sonnet 4.6 (69.2%, 36/52), GPT-5.3 (65.4%, 34/52), MiniMax (61.5%, 32/52), Grok Fast (59.6%, 31/52), and Gemini Flash (53.8%, 28/52).
-
-![Pass rate across all 5 suites and 5 models](docs/images/cross-domain-pass-rate.svg)
-
-No single model won every domain. Gemini Flash finished lowest overall (53.8%) despite tying for first on Playwright MCP (90.0%) and Google Workspace (50.0%).
+In the overview heatmap above, the pass threshold is score 80 or above, with rows sorted by pooled pass rate across all 52 runs per model: Sonnet 4.6 (69.2%, 36/52), GPT-5.3 (65.4%, 34/52), MiniMax (61.5%, 32/52), Grok Fast (59.6%, 31/52), and Gemini Flash (53.8%, 28/52). No single model won every domain — Gemini Flash finished lowest overall (53.8%) despite tying for first on Playwright MCP (90.0%) and Google Workspace (50.0%).
 
 ## Pooled browsing comparison and uncertainty
 
@@ -53,57 +51,51 @@ Playwright MCP needed 42% to 69% fewer tool calls than `agent-browser` and 49% t
 
 ## Full data tables
 
-All values match the CSV tables in [eval/visualization/outputs/data/combined](eval/visualization/outputs/data/combined) and `eval/eval-results/*/summary.json`.
+All values match the CSV tables in [eval/visualization/outputs/data/combined](eval/visualization/outputs/data/combined) and `eval/eval-results/*/summary.json`. Each model-task cell was run once (`n = 1`), so per-cell confidence intervals are wide and run-to-run variance is not measured; mean tokens and mean tool calls average over logged runs (excluding empty timeouts/failures).
 
 ### Web browsing (10 tasks per tool)
 
 Time means in the CSV include failed and timeout runs directly. On GPT-5.3, Playwright MCP shows a higher all-run mean (177.1 s) than `pinchtab` (113.1 s) only because of one 1,225.6 s `EVAL_MDN_001` failure; its median time is **59.0 s** versus 114.8 s on `pinchtab` and 174.4 s on `agent-browser` (non-timeout mean 60.6 s).
 
-| Model | Tool | Passed | Pass rate (%) | Mean score | Mean tool calls | All-run mean time (s) |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Sonnet 4.6 | playwright-mcp | 8/10 | 80.0 | 91.7 | 10.0 | 75.3 |
-| Sonnet 4.6 | pinchtab | 8/10 | 80.0 | 85.1 | 25.5 | 209.1 |
-| Sonnet 4.6 | agent-browser | 7/10 | 70.0 | 90.1 | 18.5 | 136.1 |
-| GPT-5.3 | playwright-mcp | 9/10 | 90.0 | 90.0 | 5.9 | 177.1 |
-| GPT-5.3 | pinchtab | 5/10 | 50.0 | 82.5 | 11.5 | 113.1 |
-| GPT-5.3 | agent-browser | 8/10 | 80.0 | 95.0 | 15.8 | 179.3 |
-| MiniMax | playwright-mcp | 9/10 | 90.0 | 97.5 | 7.5 | 109.7 |
-| MiniMax | pinchtab | 7/10 | 70.0 | 85.0 | 21.4 | 181.2 |
-| MiniMax | agent-browser | 6/10 | 60.0 | 82.5 | 23.9 | 315.0 |
-| Grok Fast | playwright-mcp | 6/10 | 60.0 | 90.0 | 7.3 | 59.8 |
-| Grok Fast | pinchtab | 6/10 | 60.0 | 87.5 | 15.5 | 102.6 |
-| Grok Fast | agent-browser | 6/10 | 60.0 | 85.0 | 12.5 | 91.3 |
-| Gemini Flash | playwright-mcp | 9/10 | 90.0 | 95.9 | 6.0 | 70.8 |
-| Gemini Flash | pinchtab | 5/10 | 50.0 | 85.0 | 19.9 | 88.8 |
-| Gemini Flash | agent-browser | 3/10 | 30.0 | 78.4 | 11.7 | 111.2 |
+| Model | Tool | Passed | Pass rate (%) | Mean score | Mean tokens | Mean tool calls | All-run mean time (s) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sonnet 4.6 | playwright-mcp | 8/10 | 80.0 | 91.7 | 55,447 | 10.0 | 75.3 |
+| Sonnet 4.6 | pinchtab | 8/10 | 80.0 | 85.1 | 45,390 | 25.5 | 209.1 |
+| Sonnet 4.6 | agent-browser | 7/10 | 70.0 | 90.1 | 41,935 | 18.5 | 136.1 |
+| GPT-5.3 | playwright-mcp | 9/10 | 90.0 | 90.0 | 69,707 | 5.9 | 177.1 |
+| GPT-5.3 | pinchtab | 5/10 | 50.0 | 82.5 | 33,595 | 11.5 | 113.1 |
+| GPT-5.3 | agent-browser | 8/10 | 80.0 | 95.0 | 34,402 | 15.8 | 179.3 |
+| MiniMax | playwright-mcp | 9/10 | 90.0 | 97.5 | 32,085 | 7.5 | 109.7 |
+| MiniMax | pinchtab | 7/10 | 70.0 | 85.0 | 21,983 | 21.4 | 181.2 |
+| MiniMax | agent-browser | 6/10 | 60.0 | 82.5 | 26,290 | 23.9 | 315.0 |
+| Grok Fast | playwright-mcp | 6/10 | 60.0 | 90.0 | 37,888 | 7.3 | 59.8 |
+| Grok Fast | pinchtab | 6/10 | 60.0 | 87.5 | 34,620 | 15.5 | 102.6 |
+| Grok Fast | agent-browser | 6/10 | 60.0 | 85.0 | 32,738 | 12.5 | 91.3 |
+| Gemini Flash | playwright-mcp | 9/10 | 90.0 | 95.9 | 86,656 | 6.0 | 70.8 |
+| Gemini Flash | pinchtab | 5/10 | 50.0 | 85.0 | 87,576 | 19.9 | 88.8 |
+| Gemini Flash | agent-browser | 3/10 | 30.0 | 78.4 | 60,279 | 11.7 | 111.2 |
 
 ### File management (`file-management-skills`, 14 tasks)
 
-| Model | Passed | Pass rate (%) | Mean score | Mean tool calls | All-run mean time (s) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Sonnet 4.6 | 10/14 | 71.4 | 86.9 | 16.4 | 215.0 |
-| GPT-5.3 | 8/14 | 57.1 | 80.1 | 7.0 | 109.2 |
-| MiniMax | 6/14 | 42.9 | 62.8 | 12.5 | 297.9 |
-| Grok Fast | 9/14 | 64.3 | 76.3 | 16.4 | 133.6 |
-| Gemini Flash | 7/14 | 50.0 | 80.2 | 9.6 | 65.3 |
+| Model | Passed | Pass rate (%) | Mean score | Mean tokens | Mean tool calls | All-run mean time (s) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sonnet 4.6 | 10/14 | 71.4 | 86.9 | 37,649 | 16.4 | 215.0 |
+| GPT-5.3 | 8/14 | 57.1 | 80.1 | 27,751 | 7.0 | 109.2 |
+| MiniMax | 6/14 | 42.9 | 62.8 | 13,406 | 12.5 | 297.9 |
+| Grok Fast | 9/14 | 64.3 | 76.3 | 28,825 | 16.4 | 133.6 |
+| Gemini Flash | 7/14 | 50.0 | 80.2 | 49,099 | 9.6 | 65.3 |
 
 ### Google Workspace (`google-workspace-gws-cli`, 8 tasks)
 
-| Model | Passed | Pass rate (%) | Mean score | Mean tool calls | All-run mean time (s) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Sonnet 4.6 | 3/8 | 37.5 | 64.8 | 18.5 | 204.8 |
-| GPT-5.3 | 4/8 | 50.0 | 75.0 | 6.1 | 102.0 |
-| MiniMax | 4/8 | 50.0 | 70.9 | 14.5 | 183.3 |
-| Grok Fast | 4/8 | 50.0 | 71.2 | 15.1 | 126.9 |
-| Gemini Flash | 4/8 | 50.0 | 75.0 | 8.1 | 58.5 |
+| Model | Passed | Pass rate (%) | Mean score | Mean tokens | Mean tool calls* | All-run mean time (s) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sonnet 4.6 | 3/8 | 37.5 | 64.8 | 99,012 | 24.7 | 204.8 |
+| GPT-5.3 | 4/8 | 50.0 | 75.0 | 32,897 | 8.2 | 102.0 |
+| MiniMax | 4/8 | 50.0 | 70.9 | 39,863 | 19.3 | 183.3 |
+| Grok Fast | 4/8 | 50.0 | 71.2 | 25,121 | 20.2 | 126.9 |
+| Gemini Flash | 4/8 | 50.0 | 75.0 | 73,472 | 10.8 | 58.5 |
 
-## Known data bugs and limitations
-
-- **Token chart withheld due to logging bug.** We removed `20_suite_tokens.png` and omitted raw token means from the tables above because 8 of 10 Gemini Flash `playwright-mcp` summaries in `summary.json` attribute tokens to `minimax-m2.5-free` (see [eval/src/eval/opencode-tokens.ts:249](eval/src/eval/opencode-tokens.ts#L249), which selects the first session created after `sinceMs` from a newest-first list). Spot checks across `agent-output.jsonl` show 35 of 260 summary token records disagree with per-run trajectories. We will restore a token chart after fixing session attribution and recomputing all 260 summaries.
-- **Sample size and single runs.** Each cell runs once (`n = 10` browsing, `n = 14` file management, `n = 8` Google Workspace), so confidence intervals are wide and variance across runs is not measured.
-- **Provider asymmetry.** Four models route through `github-copilot`, while MiniMax routes through `opencode/minimax-m2.5-free`. Google Workspace runs hit live account state, so inputs can shift across runs.
-- **Legacy folders.** `eval/eval-results/` also keeps earlier `file-management/` (41 runs) and `others/` (22 summaries) folders outside the 260-run tables reported here.
-- **PDF count typo.** Text in the April 2026 PDF report mentions 15 file-management tasks in one section, whereas the scored dataset contains 14 tasks. Table III appears on printed page 44 (PDF page 54).
+*\*Mean tool calls cover the 6 JSONL-logged tasks per model (`EVAL_GWS_003` and `EVAL_GWS_006` logged plain text without tool-call events). Workspace runs hit live account state.*
 
 ## Methodology
 
@@ -130,7 +122,7 @@ The full 66-page PDF is available on [Google Drive](https://drive.google.com/fil
 
 - B.E. project report, MCT's Rajiv Gandhi Institute of Technology, University of Mumbai (April 2026).
 - Conference paper presented at the International Conference on Artificial Intelligence (ICAI, pages 51 to 56): "Evaluation of Methodologies for Improving LLM Agents for General Tasks".
-- Turnitin similarity report (6% overall similarity, 0 integrity flags, pages 61 to 65).
+- Turnitin similarity report (6% overall similarity, pages 61 to 65).
 
 **Authors.** Aditya Ahire, Aniruddha Chaudhari, Raj Malave, and Soham Mahale. **Guide.** Prof. Savita Lade, Department of Computer Engineering, MCT's RGIT, Mumbai.
 
@@ -167,7 +159,7 @@ Run an evaluation suite (see [eval/README.md](eval/README.md) for all flags):
 ```bash
 bun install
 cd eval
-bun run run-eval.ts --list
+bun run run-eval.ts --config tasks/eval-config-google-workspace.json --list
 bun run run-eval.ts --config tasks/eval-config-google-workspace.json
 ```
 

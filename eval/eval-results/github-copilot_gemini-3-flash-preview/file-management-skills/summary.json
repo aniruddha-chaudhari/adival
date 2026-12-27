@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -70,7 +70,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_002",
@@ -138,7 +140,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["docx"]
+      "skills": [
+        "docx"
+      ]
     },
     {
       "id": "EVAL_FM_003",
@@ -206,7 +210,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pdf"]
+      "skills": [
+        "pdf"
+      ]
     },
     {
       "id": "EVAL_FM_004",
@@ -342,7 +348,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pptx"]
+      "skills": [
+        "pptx"
+      ]
     },
     {
       "id": "EVAL_FM_007",
@@ -366,13 +374,13 @@
       "toolCallCount": 10,
       "elapsedMs": 50051,
       "tokens": {
-        "inputTokens": 29415,
-        "outputTokens": 3336,
-        "totalTokens": 32751,
+        "inputTokens": 53229,
+        "outputTokens": 1533,
+        "totalTokens": 54762,
         "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 29415,
-            "outputTokens": 3336
+          "gemini-3-flash-preview": {
+            "inputTokens": 53229,
+            "outputTokens": 1533
           }
         }
       },
@@ -389,7 +397,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -434,13 +442,13 @@
       "toolCallCount": 6,
       "elapsedMs": 31188,
       "tokens": {
-        "inputTokens": 32632,
-        "outputTokens": 4750,
-        "totalTokens": 37382,
+        "inputTokens": 23012,
+        "outputTokens": 970,
+        "totalTokens": 23982,
         "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 32632,
-            "outputTokens": 4750
+          "gemini-3-flash-preview": {
+            "inputTokens": 23012,
+            "outputTokens": 970
           }
         }
       },
@@ -457,7 +465,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -478,7 +486,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_009",
@@ -546,7 +556,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_010",
@@ -593,7 +605,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -614,11 +626,14 @@
         "timeoutDetected": true,
         "errorDetected": false
       },
-      "skills": ["docx", "xlsx"]
+      "skills": [
+        "docx",
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_011",
-      "name": "Office Multi-App: PDF Financial Report → Excel Analysis + Word Summary",
+      "name": "Office Multi-App: PDF Financial Report \u2192 Excel Analysis + Word Summary",
       "model": "gemini-3-flash-preview",
       "status": "pass",
       "score": 100,
@@ -661,7 +676,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -682,11 +697,15 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["docx", "pdf", "xlsx"]
+      "skills": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_012",
-      "name": "Excel: Cell-Level Formula — Count Countries per Company with Employee Filter",
+      "name": "Excel: Cell-Level Formula \u2014 Count Countries per Company with Employee Filter",
       "model": "gemini-3-flash-preview",
       "status": "partial",
       "score": 63,
@@ -750,11 +769,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_013",
-      "name": "Excel: Sheet-Level Manipulation — Merge RANGES into LISTS with Sorted Sections and Totals",
+      "name": "Excel: Sheet-Level Manipulation \u2014 Merge RANGES into LISTS with Sorted Sections and Totals",
       "model": "gemini-3-flash-preview",
       "status": "partial",
       "score": 63,
@@ -818,7 +839,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_014",
@@ -865,7 +888,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -886,7 +909,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["xlsx"]
+      "skills": [
+        "xlsx"
+      ]
     },
     {
       "id": "EVAL_FM_015",
@@ -933,7 +958,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -954,7 +979,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pptx"]
+      "skills": [
+        "pptx"
+      ]
     }
   ],
   "analysis": {

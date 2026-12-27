@@ -70,7 +70,9 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_WIKI_002",
@@ -117,7 +119,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -138,7 +140,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_NPM_001",
@@ -206,7 +210,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_ARXIV_001",
@@ -253,7 +259,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -274,7 +280,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_MDN_001",
@@ -342,7 +350,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_HN_001",
@@ -410,7 +420,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_PYPI_001",
@@ -478,7 +490,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_STACKOVERFLOW_002",
@@ -502,13 +516,13 @@
       "toolCallCount": 14,
       "elapsedMs": 106543,
       "tokens": {
-        "inputTokens": 575984,
-        "outputTokens": 31327,
-        "totalTokens": 607311,
+        "inputTokens": 56431,
+        "outputTokens": 1813,
+        "totalTokens": 58244,
         "byModel": {
           "gemini-3-flash-preview": {
-            "inputTokens": 575984,
-            "outputTokens": 31327
+            "inputTokens": 56431,
+            "outputTokens": 1813
           }
         }
       },
@@ -525,7 +539,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -546,11 +560,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_GH_003",
-      "name": "GitHub: Issue Triage — Label & Milestone Extraction",
+      "name": "GitHub: Issue Triage \u2014 Label & Milestone Extraction",
       "model": "gemini-3-flash-preview",
       "status": "pass",
       "score": 100,
@@ -570,13 +586,13 @@
       "toolCallCount": 13,
       "elapsedMs": 56924,
       "tokens": {
-        "inputTokens": 626176,
-        "outputTokens": 34747,
-        "totalTokens": 660923,
+        "inputTokens": 60242,
+        "outputTokens": 566,
+        "totalTokens": 60808,
         "byModel": {
           "gemini-3-flash-preview": {
-            "inputTokens": 626176,
-            "outputTokens": 34747
+            "inputTokens": 60242,
+            "outputTokens": 566
           }
         }
       },
@@ -593,7 +609,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -614,7 +630,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     },
     {
       "id": "EVAL_CANIUSE_001",
@@ -661,7 +679,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -682,7 +700,9 @@
         "timeoutDetected": false,
         "errorDetected": true
       },
-      "skills": ["pinchtab"]
+      "skills": [
+        "pinchtab"
+      ]
     }
   ],
   "analysis": {

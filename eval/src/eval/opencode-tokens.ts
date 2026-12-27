@@ -203,6 +203,85 @@ function parseExport(data: SessionExport): Omit<TokenUsage, "sessionId"> {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
+// JSONL stdout helpers (preferred — zero cross-session attribution risk)
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Extract the first `sessionID` emitted in `opencode run --format json` stdout.
+ */
+export function extractSessionIdFromJsonl(rawOutput: string): string | null {
+  for (const line of rawOutput.split("\n")) {
+    const trimmed = line.trim();
+    if (!trimmed || !trimmed.startsWith("{")) continue;
+    try {
+      const ev = JSON.parse(trimmed) as { sessionID?: unknown };
+      if (typeof ev.sessionID === "string" && ev.sessionID.length > 0) {
+        return ev.sessionID;
+      }
+    } catch {
+      // Ignore non-JSON lines
+    }
+  }
+  return null;
+}
+
+/**
+ * Sum token usage directly from `step_finish` events in `opencode run --format json` stdout.
+ * Returns null if no `step_finish` token events are present (e.g. plain-text or empty output).
+ */
+export function parseTokensFromJsonl(rawOutput: string, modelId?: string): TokenUsage | null {
+  let inputTokens = 0;
+  let outputTokens = 0;
+  let reasoningTokens = 0;
+  let stepCount = 0;
+  let sessionId: string | null = null;
+  let earliestTs: number | null = null;
+  let latestTs: number | null = null;
+
+  for (const line of rawOutput.split("\n")) {
+    const trimmed = line.trim();
+    if (!trimmed || !trimmed.startsWith("{")) continue;
+    try {
+      const ev = JSON.parse(trimmed) as {
+        type?: string;
+        sessionID?: string;
+        timestamp?: number;
+        part?: { tokens?: MessageTokens };
+      };
+      if (!sessionId && typeof ev.sessionID === "string" && ev.sessionID.length > 0) {
+        sessionId = ev.sessionID;
+      }
+      if (typeof ev.timestamp === "number") {
+        if (earliestTs === null || ev.timestamp < earliestTs) earliestTs = ev.timestamp;
+        if (latestTs === null || ev.timestamp > latestTs) latestTs = ev.timestamp;
+      }
+      if (ev.type === "step_finish" && ev.part?.tokens) {
+        const t = ev.part.tokens;
+        inputTokens += t.input ?? 0;
+        outputTokens += t.output ?? 0;
+        reasoningTokens += t.reasoning ?? 0;
+        stepCount++;
+      }
+    } catch {
+      // Ignore non-JSON lines
+    }
+  }
+
+  if (stepCount === 0) return null;
+
+  const shortModel = modelId ? modelId.split("/").pop() : undefined;
+  return {
+    sessionId: sessionId ?? "jsonl",
+    inputTokens,
+    outputTokens,
+    reasoningTokens,
+    totalTokens: inputTokens + outputTokens + reasoningTokens,
+    durationMs: earliestTs !== null && latestTs !== null ? latestTs - earliestTs : null,
+    byModel: shortModel ? { [shortModel]: { inputTokens, outputTokens } } : undefined,
+  };
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
 // Public API
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -249,10 +328,16 @@ export async function getLatestSessionTokens(): Promise<TokenUsage | null> {
 export async function getSessionTokensSince(sinceMs: number): Promise<TokenUsage | null> {
   const sessions = await listSessions();
 
-  const target = sessions.find(s => {
-    const created = getSessionCreatedMs(s);
-    return created !== null && created >= sinceMs;
-  });
+  // listSessions() is newest-first; pick the earliest session created at/after sinceMs
+  // so concurrent or subsequent sessions do not hijack attribution.
+  const candidates = sessions
+    .map(s => ({ session: s, created: getSessionCreatedMs(s) }))
+    .filter((item): item is { session: SessionListEntry; created: number } =>
+      item.created !== null && item.created >= sinceMs
+    )
+    .sort((a, b) => a.created - b.created);
+
+  const target = candidates[0]?.session;
 
   if (!target) {
     return getLatestSessionTokens();

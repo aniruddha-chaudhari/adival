@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -94,13 +94,13 @@
       "toolCallCount": 3,
       "elapsedMs": 56290,
       "tokens": {
-        "inputTokens": 113609,
-        "outputTokens": 64389,
-        "totalTokens": 177998,
+        "inputTokens": 88338,
+        "outputTokens": 89,
+        "totalTokens": 88427,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 113609,
-            "outputTokens": 64389
+          "gemini-3-flash-preview": {
+            "inputTokens": 88338,
+            "outputTokens": 89
           }
         }
       },
@@ -117,7 +117,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -162,13 +162,13 @@
       "toolCallCount": 4,
       "elapsedMs": 56687,
       "tokens": {
-        "inputTokens": 116590,
-        "outputTokens": 66239,
-        "totalTokens": 182829,
+        "inputTokens": 63261,
+        "outputTokens": 112,
+        "totalTokens": 63373,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 116590,
-            "outputTokens": 66239
+          "gemini-3-flash-preview": {
+            "inputTokens": 63261,
+            "outputTokens": 112
           }
         }
       },
@@ -185,7 +185,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -230,13 +230,13 @@
       "toolCallCount": 2,
       "elapsedMs": 49598,
       "tokens": {
-        "inputTokens": 119571,
-        "outputTokens": 68087,
-        "totalTokens": 187658,
+        "inputTokens": 35413,
+        "outputTokens": 116,
+        "totalTokens": 35529,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 119571,
-            "outputTokens": 68087
+          "gemini-3-flash-preview": {
+            "inputTokens": 35413,
+            "outputTokens": 116
           }
         }
       },
@@ -253,7 +253,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -298,13 +298,13 @@
       "toolCallCount": 6,
       "elapsedMs": 70130,
       "tokens": {
-        "inputTokens": 122823,
-        "outputTokens": 70104,
-        "totalTokens": 192927,
+        "inputTokens": 125071,
+        "outputTokens": 457,
+        "totalTokens": 125528,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 122823,
-            "outputTokens": 70104
+          "gemini-3-flash-preview": {
+            "inputTokens": 125071,
+            "outputTokens": 457
           }
         }
       },
@@ -366,13 +366,13 @@
       "toolCallCount": 5,
       "elapsedMs": 58994,
       "tokens": {
-        "inputTokens": 125533,
-        "outputTokens": 71785,
-        "totalTokens": 197318,
+        "inputTokens": 90981,
+        "outputTokens": 411,
+        "totalTokens": 91392,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 125533,
-            "outputTokens": 71785
+          "gemini-3-flash-preview": {
+            "inputTokens": 90981,
+            "outputTokens": 411
           }
         }
       },
@@ -389,7 +389,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -434,13 +434,13 @@
       "toolCallCount": 3,
       "elapsedMs": 42644,
       "tokens": {
-        "inputTokens": 128243,
-        "outputTokens": 73466,
-        "totalTokens": 201709,
+        "inputTokens": 67523,
+        "outputTokens": 269,
+        "totalTokens": 67792,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 128243,
-            "outputTokens": 73466
+          "gemini-3-flash-preview": {
+            "inputTokens": 67523,
+            "outputTokens": 269
           }
         }
       },
@@ -457,7 +457,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -525,7 +525,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -570,13 +570,13 @@
       "toolCallCount": 2,
       "elapsedMs": 65525,
       "tokens": {
-        "inputTokens": 135831,
-        "outputTokens": 78175,
-        "totalTokens": 214006,
+        "inputTokens": 53420,
+        "outputTokens": 146,
+        "totalTokens": 53566,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 135831,
-            "outputTokens": 78175
+          "gemini-3-flash-preview": {
+            "inputTokens": 53420,
+            "outputTokens": 146
           }
         }
       },
@@ -593,7 +593,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -618,7 +618,7 @@
     },
     {
       "id": "EVAL_GH_003",
-      "name": "GitHub: Issue Triage — Label & Milestone Extraction",
+      "name": "GitHub: Issue Triage \u2014 Label & Milestone Extraction",
       "model": "gemini-3-flash-preview",
       "status": "pass",
       "score": 100,
@@ -638,13 +638,13 @@
       "toolCallCount": 3,
       "elapsedMs": 71565,
       "tokens": {
-        "inputTokens": 140167,
-        "outputTokens": 80864,
-        "totalTokens": 221031,
+        "inputTokens": 90172,
+        "outputTokens": 134,
+        "totalTokens": 90306,
         "byModel": {
-          "minimax-m2.5-free": {
-            "inputTokens": 140167,
-            "outputTokens": 80864
+          "gemini-3-flash-preview": {
+            "inputTokens": 90172,
+            "outputTokens": 134
           }
         }
       },
@@ -661,7 +661,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,

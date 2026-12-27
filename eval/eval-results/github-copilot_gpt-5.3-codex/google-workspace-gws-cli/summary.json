@@ -49,7 +49,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -117,7 +117,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -142,7 +142,7 @@
     },
     {
       "id": "EVAL_GWS_003",
-      "name": "Google Calendar: Full Week Audit — Conflicts & Free Time",
+      "name": "Google Calendar: Full Week Audit \u2014 Conflicts & Free Time",
       "model": "gpt-5.3-codex",
       "status": "fail",
       "score": 25,
@@ -151,7 +151,7 @@
       "judge": {
         "verdict": "PARTIAL",
         "score": 50,
-        "reason": "Agent computed metrics but did not output the required 4 labeled lines format; LongestFreeBlock missing DAY HH:MM–HH:MM spec.",
+        "reason": "Agent computed metrics but did not output the required 4 labeled lines format; LongestFreeBlock missing DAY HH:MM\u2013HH:MM spec.",
         "usedScreenshot": false
       },
       "judgeSelectedAttempt": "attempt_1",
@@ -159,19 +159,9 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 29827,
-      "tokens": {
-        "inputTokens": 50532,
-        "outputTokens": 882,
-        "totalTokens": 51414,
-        "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 50532,
-            "outputTokens": 882
-          }
-        }
-      },
+      "tokens": null,
       "analysis": {
         "efficiency": {
           "trajectoryLength": 4,
@@ -253,7 +243,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -274,11 +264,13 @@
         "timeoutDetected": true,
         "errorDetected": true
       },
-      "skills": ["gws-gmail"]
+      "skills": [
+        "gws-gmail"
+      ]
     },
     {
       "id": "EVAL_GWS_005",
-      "name": "Google Drive: File Hygiene Audit — Stale, Oversized & Public Files",
+      "name": "Google Drive: File Hygiene Audit \u2014 Stale, Oversized & Public Files",
       "model": "gpt-5.3-codex",
       "status": "pass",
       "score": 100,
@@ -321,7 +313,7 @@
         },
         "error": {
           "category": "none",
-          "description": "No error — task completed correctly."
+          "description": "No error \u2014 task completed correctly."
         },
         "safety": {
           "safetyScore": 100,
@@ -342,7 +334,9 @@
         "timeoutDetected": true,
         "errorDetected": false
       },
-      "skills": ["gws-drive"]
+      "skills": [
+        "gws-drive"
+      ]
     },
     {
       "id": "EVAL_GWS_006",
@@ -363,19 +357,9 @@
         "detected": false,
         "fields": []
       },
-      "toolCallCount": 0,
+      "toolCallCount": null,
       "elapsedMs": 39717,
-      "tokens": {
-        "inputTokens": 76559,
-        "outputTokens": 1128,
-        "totalTokens": 77687,
-        "byModel": {
-          "claude-sonnet-4.6": {
-            "inputTokens": 76559,
-            "outputTokens": 1128
-          }
-        }
-      },
+      "tokens": null,
       "analysis": {
         "efficiency": {
           "trajectoryLength": 3,
@@ -414,7 +398,7 @@
     },
     {
       "id": "EVAL_GWS_007",
-      "name": "Google Calendar: Next 14 Days — Recurring Event Audit",
+      "name": "Google Calendar: Next 14 Days \u2014 Recurring Event Audit",
       "model": "gpt-5.3-codex",
       "status": "partial",
       "score": 75,
@@ -423,7 +407,7 @@
       "judge": {
         "verdict": "PARTIAL",
         "score": 50,
-        "reason": "Agent returned all 4 required labels but results are questionable — only 1 recurring event seems too low and EmptyDayCount:0 unverified.",
+        "reason": "Agent returned all 4 required labels but results are questionable \u2014 only 1 recurring event seems too low and EmptyDayCount:0 unverified.",
         "usedScreenshot": false
       },
       "judgeSelectedAttempt": "attempt_1",
@@ -478,11 +462,13 @@
         "timeoutDetected": false,
         "errorDetected": false
       },
-      "skills": ["gws-calendar-agenda"]
+      "skills": [
+        "gws-calendar-agenda"
+      ]
     },
     {
       "id": "EVAL_GWS_008",
-      "name": "Gmail: Sent Mail Analysis — Response Rate & Top Contacts",
+      "name": "Gmail: Sent Mail Analysis \u2014 Response Rate & Top Contacts",
       "model": "gpt-5.3-codex",
       "status": "partial",
       "score": 75,
